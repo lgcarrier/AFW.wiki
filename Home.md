@@ -1,0 +1,1 @@
+AFW version 5.x is compatible with Oracle APEX 5.0
